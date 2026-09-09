@@ -7,7 +7,7 @@
 #   By: ttezcan <ttezcan@student.42istanbul.com.tr> +#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/06/24 22:25:23 by ttezcan            #+#    #+#             #
-#   Updated: 2026/07/30 00:10:46 by ttezcan           ###   ########.fr       #
+#   Updated: 2026/09/09 18:46:36 by ttezcan           ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -60,19 +60,23 @@ def main() -> None:
         item_average = round(100 * dictionary[_] / sum(dictionary.values()), 1)
         print(f"Item {i} represents {item_average}%")
 
-    maximum = key_list[0]
-    minimum = key_list[0]
-    for key in key_list:
-        if dictionary[maximum] < dictionary[key]:
-            maximum = key
-        elif dictionary[minimum] > dictionary[key]:
-            minimum = key
-    print(f"Item most abundant: {maximum} with quantity {dictionary[maximum]}")
-    print(
-        f"Item least abundant: {minimum} with quantity {dictionary[minimum]}"
-    )
-    dictionary.update({"magic_item": 1})
-    print(f"Updated inventory: {dictionary}")
+    try:
+        maximum = key_list[0]
+        minimum = key_list[0]
+        for key in key_list:
+            if dictionary[maximum] < dictionary[key]:
+                maximum = key
+            elif dictionary[minimum] > dictionary[key]:
+                minimum = key
+        print(
+            f"Item most abundant: {maximum} with quantity {dictionary[maximum]}")
+        print(
+            f"Item least abundant: {minimum} with quantity {dictionary[minimum]}"
+        )
+        dictionary.update({"magic_item": 1})
+        print(f"Updated inventory: {dictionary}")
+    except IndexError as ie:
+        print(ie)
 
 
 if __name__ == "__main__":
