@@ -7,7 +7,7 @@
 #   By: ttezcan <ttezcan@student.42istanbul.com.tr> +#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/06/24 22:25:23 by ttezcan            #+#    #+#             #
-#   Updated: 2026/09/09 18:46:36 by ttezcan           ###   ########.fr       #
+#   Updated: 2026/09/09 18:57:02 by ttezcan           ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -69,9 +69,11 @@ def main() -> None:
             elif dictionary[minimum] > dictionary[key]:
                 minimum = key
         print(
-            f"Item most abundant: {maximum} with quantity {dictionary[maximum]}")
+            f"Item most abundant: {maximum} with quantity"
+            f" {dictionary[maximum]}")
         print(
-            f"Item least abundant: {minimum} with quantity {dictionary[minimum]}"
+            f"Item least abundant: {minimum} with quantity"
+            f" {dictionary[minimum]}"
         )
         dictionary.update({"magic_item": 1})
         print(f"Updated inventory: {dictionary}")
