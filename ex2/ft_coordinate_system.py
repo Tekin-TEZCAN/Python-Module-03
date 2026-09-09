@@ -7,7 +7,7 @@
 #   By: ttezcan <ttezcan@student.42istanbul.com.tr> +#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/06/24 22:22:30 by ttezcan            #+#    #+#             #
-#   Updated: 2026/06/24 22:22:33 by ttezcan           ###   ########.fr       #
+#   Updated: 2026/07/30 16:32:27 by ttezcan           ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -58,8 +58,8 @@ def main() -> None:
     print("Get a first set of coordinate")
     first_coordinates: tuple[float, float, float] = get_player_pos()
     print(f"Got a first tuple: {first_coordinates}")
-    print(f"It includes: X={first_coordinates[0]},", end="")
-    print(f"Y={first_coordinates[1]},", end="")
+    print(f"It includes: X={first_coordinates[0]}, ", end="")
+    print(f"Y={first_coordinates[1]}, ", end="")
     print(f"Z= {first_coordinates[2]}")
     center_tuple = 0, 0, 0
     distance_to_center: float = distance_calculator(
