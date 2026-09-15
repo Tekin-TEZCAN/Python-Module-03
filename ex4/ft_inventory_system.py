@@ -7,7 +7,7 @@
 #   By: ttezcan <ttezcan@student.42istanbul.com.tr> +#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/06/24 22:25:23 by ttezcan            #+#    #+#             #
-#   Updated: 2026/09/09 18:57:02 by ttezcan           ###   ########.fr       #
+#   Updated: 2026/09/15 16:40:12 by ttezcan           ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -41,7 +41,7 @@ def main() -> None:
             print(
                 f"Quantity error for '{argv_list[i].split(':')[0]}':"
                 " invalid literal for int() with base 10: "
-                "'{argv_list[i].split(':')[1]}'"
+                f"'{argv_list[i].split(':')[1]}'"
             )
             i += 1
 

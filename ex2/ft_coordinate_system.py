@@ -7,7 +7,7 @@
 #   By: ttezcan <ttezcan@student.42istanbul.com.tr> +#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/06/24 22:22:30 by ttezcan            #+#    #+#             #
-#   Updated: 2026/07/30 16:32:27 by ttezcan           ###   ########.fr       #
+#   Updated: 2026/09/15 15:15:25 by ttezcan           ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -60,7 +60,7 @@ def main() -> None:
     print(f"Got a first tuple: {first_coordinates}")
     print(f"It includes: X={first_coordinates[0]}, ", end="")
     print(f"Y={first_coordinates[1]}, ", end="")
-    print(f"Z= {first_coordinates[2]}")
+    print(f"Z={first_coordinates[2]}")
     center_tuple = 0, 0, 0
     distance_to_center: float = distance_calculator(
         center_tuple, first_coordinates)
@@ -72,7 +72,8 @@ def main() -> None:
     distance_between_two_coordinates: float = distance_calculator(
         first_coordinates, second_coordinate)
     print(
-        f"Distance to center: {distance_between_two_coordinates}")
+        "Distance between the 2 sets of coordinates: "
+        f"{distance_between_two_coordinates}")
 
 
 if __name__ == "__main__":

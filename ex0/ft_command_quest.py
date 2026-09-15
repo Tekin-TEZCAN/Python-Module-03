@@ -7,7 +7,7 @@
 #   By: ttezcan <ttezcan@student.42istanbul.com.tr> +#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/06/24 22:21:47 by ttezcan            #+#    #+#             #
-#   Updated: 2026/06/24 22:22:07 by ttezcan           ###   ########.fr       #
+#   Updated: 2026/09/15 15:10:22 by ttezcan           ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -17,7 +17,7 @@ import sys
 def main() -> None:
     argv_list: list[str] = sys.argv
     print("=== Command Quest ===")
-    print(f"Program name: {argv_list[0]}")
+    print(f'Program name: {argv_list[0].split("/")[-1]}')
     length: int = len(argv_list)
     i: int = 1
     if length == 1:

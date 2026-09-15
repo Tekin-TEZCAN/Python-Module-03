@@ -7,7 +7,7 @@
 #   By: ttezcan <ttezcan@student.42istanbul.com.tr> +#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/06/24 22:22:20 by ttezcan            #+#    #+#             #
-#   Updated: 2026/06/24 22:22:26 by ttezcan           ###   ########.fr       #
+#   Updated: 2026/09/15 15:12:27 by ttezcan           ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -19,7 +19,7 @@ def main() -> None:
     argv_list: list[str] = sys.argv
     if len(argv_list) < 2:
         print("No scores provided. Usage: python3", end="")
-        print("ft_score_analytics.py <score1> <score2>")
+        print("ft_score_analytics.py <score1> <score2> ...")
         return
     number_list: list[int] = [0] * (len(argv_list) - 1)
     i: int = 1
@@ -34,7 +34,7 @@ def main() -> None:
             i += 1
     if check_exception:
         print("No scores provided. Usage: python3", end="")
-        print("ft_score_analytics.py <score1> <score2>")
+        print("ft_score_analytics.py <score1> <score2> ...")
         return
     length_number_list = len(number_list)
     sum_number_list: int = sum(number_list)
